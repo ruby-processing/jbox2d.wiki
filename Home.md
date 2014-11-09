@@ -20,7 +20,7 @@ def setup
   box2d.create_world  
   ...
 ```
-Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Dan Shiffman version, to give a cleaner more ruby like experience and most options can be set using either `init_options` (gravity etc) or `step_options` like all good ruby the code says it all, see code from the Box2D class, where warm stands for warm_starting and continuous stands for continuous_physics for the sake of brevity:-
+Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Dan Shiffman version, to give a cleaner more ruby like experience. Most options can now be set using either `init_options` (gravity etc) or `step_options` (time_step). Like all good ruby the code says it all, see code below from the Box2D class, where warm stands for warm_starting and continuous stands for continuous_physics for the sake of brevity:-
 ```ruby
   def init_options(args = {})
     scale = args[:scale] || 10.0
