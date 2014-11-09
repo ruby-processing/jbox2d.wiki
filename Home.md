@@ -27,13 +27,13 @@ Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Da
     gravity = args[:gravity] || [0, -10.0]
     warm = args[:warm] || true
     continuous = args[:continuous] || true
-    set_options(scale, gravity.to_java(Java::float), warm, continuous)   
+    set_options(scale, gravity.to_java(Java::float), warm, continuous) # java method  
   end
 
   def step_options(args = {})
     time_step = args[:time_step] || 1.0 / 60
     velocity = args[:velocity_iter] || 8
     position = args[:position_iter] || 10
-    set_step(time_step, velocity, position)
+    set_step(time_step, velocity, position) # java method
   end
 ```
