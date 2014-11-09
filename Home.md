@@ -37,4 +37,8 @@ Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Da
     set_step(time_step, velocity, position) # java method
   end
 ```
-### Translating from sketch to physics world and vice versa
+### From sketch to physics world and vice versa
+
+Because of the peculiar choice by the processing guys down is up (dimensions in pixels) jbox2d doesn't like to live in the pixel world, and prefers meters or feet and inches (whatever so you need to scale between the two worlds). You should checkout the [example sketches][].
+
+[example sketches]:https://github.com/ruby-processing/jbox2d/blob/master/examples/
