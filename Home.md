@@ -20,7 +20,7 @@ def setup
   box2d.create_world  
   ...
 ```
-Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Dan Shiffman version, to give a cleaner more ruby like experience and most options can be set using either `init_options` (gravity etc) or `step_options` like all good ruby the code says it see code from the Box2D class
+Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Dan Shiffman version, to give a cleaner more ruby like experience and most options can be set using either `init_options` (gravity etc) or `step_options` like all good ruby the code says it all, see code from the Box2D class:-
 ```ruby
   def init_options(args = {})
     scale = args[:scale] || 10.0
