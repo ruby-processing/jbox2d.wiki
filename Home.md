@@ -10,10 +10,7 @@ You then need to create an instance of `Box2D` in the setup
 ```ruby
 def setup
   size(400,300)
-  @box2d = Box2D.new(self)
-  box2d.init_options(gravity: [0, -20])
-  box2d.create_world  
-  ...
+  @box2d = WorldBuilder.build(app: self, gravity: [0, -20]) 
 ```
 Since version 0.2.0 the design of the `pbox2d` is somewhat different from the Dan Shiffman version, to give a cleaner more ruby like experience. Most options can now be set using either `init_options` (gravity etc) or `step_options` (time_step). Like all good ruby the code says it all, see code extract below from the Box2D class, where warm stands for warm_starting and continuous stands for continuous_physics for the sake of brevity:-
 ```ruby
